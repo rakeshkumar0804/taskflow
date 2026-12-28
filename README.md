@@ -448,3 +448,11 @@ This project is licensed under the [MIT License](LICENSE).
 **Rakesh Kumar**
 - GitHub: [@rakeshkumar0804](https://github.com/rakeshkumar0804)
 - LinkedIn: [Rakesh Kumar](https://linkedin.com/in/rakesh-kumar-520754246)
+
+## Smoke test
+
+Static repository smoke test (no database or install needed):
+
+```bash
+node --test tests/smoke.test.mjs
+```
